@@ -1,0 +1,23 @@
+{
+  "repo": "diskgenius-recovery",
+  "product": "DiskGenius",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://toolix.me/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "diskgenius",
+    "partition-manager",
+    "data-recovery",
+    "disk-clone",
+    "bad-sector",
+    "volume-repair",
+    "windows-utility"
+  ],
+  "site": "toolix.me",
+  "product_title": "DiskGenius Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
